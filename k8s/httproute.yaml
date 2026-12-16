@@ -7,7 +7,7 @@ spec:
     - name: supdeco-m2-gl-s-nguema-gw
       sectionName: https
   hostnames:
-    - DOMAINE
+    - simon.supdeco.sn
   rules:
     - matches:
         - path:
