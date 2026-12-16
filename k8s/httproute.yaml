@@ -1,0 +1,18 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: supdeco-m2-gl-s-nguema-route
+spec:
+  parentRefs:
+    - name: supdeco-m2-gl-s-nguema-gw
+      sectionName: https
+  hostnames:
+    - DOMAINE
+  rules:
+    - matches:
+        - path:
+            type: PathPrefix
+            value: /
+      backendRefs:
+        - name: supdeco-m2-gl-s-nguema-svc
+          port: 80
