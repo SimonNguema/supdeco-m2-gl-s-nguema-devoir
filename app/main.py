@@ -1,7 +1,7 @@
 import os
 from fastapi import FastAPI
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 app = FastAPI(title="Devoir Cloud Native - Simon NGUEMA")
 
