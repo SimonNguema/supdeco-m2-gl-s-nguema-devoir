@@ -7,6 +7,6 @@ def test_root():
     r = client.get("/")
     assert r.status_code == 200
     data = r.json()
-    assert data["prenom"] == "Simon"
+    assert data["prenom"] == "Faux"
     assert data["nom"] == "NGUEMA"
     assert data["version"] == VERSION
